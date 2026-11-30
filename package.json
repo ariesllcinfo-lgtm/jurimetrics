@@ -1,0 +1,11 @@
+{
+  "name": "jurimetrics",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "deploy": "cf deploy ./public"
+  },
+  "devDependencies": {
+    "cf": "latest"
+  }
+}
