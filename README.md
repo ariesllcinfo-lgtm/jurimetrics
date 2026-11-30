@@ -1,13 +1,7 @@
-# jurimetrics
-Jurimetrics and Computational Science of Legal Institutions
-
-計量法学・計算法制度科学の独立研究サイト。v0.1 は編集プレビュー。
-
-## ローカル確認
-`public/index.html` をブラウザで開く。外部依存なし。
-
-## Cloudflare Workers Builds
-Worker: `jurimetrics` / branch: `main` / root: リポジトリのルート / build command: 空欄 / deploy command: `npm run deploy`。
-依存関係のインストール後、静的ファイルをデプロイする。
-
-本番公開前に記事の典拠・運営者表記・noindex解除の可否を確認する。公開リポジトリには秘密情報や未公開論文を保存しない。
+# Jurimetrics.jp
+Notionを正本とする記事CMS。デジタル法学会と同じCloudflare Workers + Notion API方式。
+[記事CMS](https://app.notion.com/p/4285152239748126a563d43aaf103e07)
+公開可がONの行のみ一覧・個別本文に掲載する。slugは小文字英数とハイフン、重複不可。公開チェックを外した記事は次回取得から除外。公開日と著者は任意。本文は公開用に限定し、内部メモや添付ファイルを置かない。
+Cloudflare Worker jurimetricsのSecretにNOTION_TOKENを設定し、読み取り専用のNotion integrationをCMSにだけ接続する。キーはリポジトリに置かない。
+API: GET /api/articles, GET /api/articles/:slug。キャッシュなし。Notion障害時はエラー表示。
+Deploy: npm run deploy（cf + Vite）。正式公開前はnoindex。

@@ -1,11 +1,15 @@
 {
   "name": "jurimetrics",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "deploy": "cf deploy ./public"
+    "deploy": "cf deploy",
+    "build": "cf build"
   },
   "devDependencies": {
-    "cf": "latest"
+    "cf": "1.0.0-rc.6",
+    "@cloudflare/vite-plugin": "rc",
+    "vite": "latest"
   }
 }
