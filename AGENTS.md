@@ -1,0 +1,2 @@
+# Agent instructions
+Read DESIGN.md and docs/design-knowledge.md before any frontend or presentation work. Preserve existing publication gating, noindex and API. Use semantic HTML, local CSS, responsive layout and accessible keyboard controls. No third-party scripts or dependencies solely for visual effect. Run the acceptance checks in DESIGN.md before deployment; disclose checks not run. Keep design decisions in version control.
