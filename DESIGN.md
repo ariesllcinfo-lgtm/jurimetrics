@@ -9,3 +9,6 @@ Editorial masthead; a single main headline and two reading/lab actions; explanat
 Keep Notion as source of truth, explicit 公開可 gating, no-store APIs, noindex/nofollow preview, existing article URLs and calculation model. Do not expose drafts, secrets or private Notion content. Prefer local CSS, native controls and DOM textContent. Do not invent research metrics or affiliations.
 ## Acceptance
 See docs/design-knowledge.md. Test navigation with keyboard and mobile, article list/detail/empty/error, long titles and table/code overflow, and lab defaults (100/90/80 => 90/72/28), extremes and resize. Confirm no horizontal body overflow at widths 320–1440. Verify noindex and API unchanged. Browser QA is required before production release.
+
+## v0.4 direction (supersedes v0.3 visual tokens)
+Scientific editorial: dark ink hero and computational lab, warm white reading surface, acid-green mathematical accents, original SVG, typography-led research index. Hallmark and Taste Skill source guidance consulted; selected rules applied. Full upstream lint and browser gate not installed or executed. Preserve all API and publication requirements above.
