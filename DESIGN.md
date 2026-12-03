@@ -12,3 +12,6 @@ See docs/design-knowledge.md. Test navigation with keyboard and mobile, article 
 
 ## v0.4 direction (supersedes v0.3 visual tokens)
 Scientific editorial: dark ink hero and computational lab, warm white reading surface, acid-green mathematical accents, original SVG, typography-led research index. Hallmark and Taste Skill source guidance consulted; selected rules applied. Full upstream lint and browser gate not installed or executed. Preserve all API and publication requirements above.
+
+## v0.5 motion and palette (supersedes v0.4 acid accents)
+User preference: no neon. Use muted bronze #c4ae88 on navy #17212b; paper reading area remains light. Hero type enters once; SVG lines draw progressively (normalized pathLength); section/index entries animate once at intersection without hiding content pending scripts; lab bars use scaleX rather than layout-changing width animation. Hover/focus, mobile menu and anchor scroll are restrained. Respect prefers-reduced-motion; no infinite decorative loops, no third-party motion libraries. Browser QA still required.
